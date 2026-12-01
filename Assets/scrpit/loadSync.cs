@@ -3,9 +3,14 @@ using UnityEngine.SceneManagement;
 
 public class loadSync : MonoBehaviour
 {
-    public string sceneName;
-    public void LoadSceneByName()
+    public void Jogar()
     {
-        SceneManager.LoadSceneAsync(sceneName);
+        SceneManager.LoadScene("Level1");
+    }
+
+    public void Sair()
+    {
+        Debug.Log("Saindo do jogo...");
+        Application.Quit();
     }
 }
