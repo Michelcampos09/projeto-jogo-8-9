@@ -18,8 +18,8 @@ EditorBuildSettings:
     path: Assets/Scenes/Level3.unity
     guid: 31a872034835a1f458f82a8d036dcd3e
   - enabled: 1
-    path: Assets/Scenes/Level4.unity
-    guid: ae34c4ddfd6843b4a91701b7cdc7d82c
+    path: Assets/Scenes/GameOver.unity
+    guid: fac9dbe1ff4723541bdc075a45b2ef87
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

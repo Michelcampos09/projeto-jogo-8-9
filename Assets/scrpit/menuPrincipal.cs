@@ -2,15 +2,15 @@ using UnityEngine;
 
 public class menuPrincipal : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public GameObject painelControles;
+
+    public void AbrirControles()
     {
-        
+        painelControles.SetActive(true);
     }
 
-    // Update is called once per frame
-    void Update()
+    public void FecharControles()
     {
-        
+        painelControles.SetActive(false);
     }
 }

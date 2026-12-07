@@ -13,4 +13,8 @@ public class loadSync : MonoBehaviour
         Debug.Log("Saindo do jogo...");
         Application.Quit();
     }
+    public void VoltarMenu()
+    {
+        SceneManager.LoadScene("Menu");
+    }
 }
