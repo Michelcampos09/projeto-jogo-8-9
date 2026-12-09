@@ -369,8 +369,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 14, y: -89.09992}
-  m_SizeDelta: {x: 205, y: 84.0754}
+  m_AnchoredPosition: {x: 18, y: -45}
+  m_SizeDelta: {x: 192, y: 59}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &241407499
 MonoBehaviour:
@@ -448,7 +448,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 9006458582920189957, guid: 320ad169368341042b3c817424fb02a1, type: 3}
+  m_Sprite: {fileID: 3581271373746933516, guid: 6fb1fdb0d74683b4382f64404013fbbf, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -927,8 +927,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -102, y: 15}
-  m_SizeDelta: {x: 181.3105, y: 82.88}
+  m_AnchoredPosition: {x: 18, y: 25}
+  m_SizeDelta: {x: 192, y: 59}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &616575524
 MonoBehaviour:
@@ -1006,7 +1006,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1667188478217007003, guid: 024e9bc9a2e261448b5eea38f1a882f0, type: 3}
+  m_Sprite: {fileID: 5568671074923901317, guid: 55ebb2d4b06575c45a5110c82e1b4a9f, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1527,8 +1527,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 127, y: 15}
-  m_SizeDelta: {x: 186.6868, y: 82.88}
+  m_AnchoredPosition: {x: 18, y: -115}
+  m_SizeDelta: {x: 192, y: 59}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &992269830
 MonoBehaviour:
@@ -1606,7 +1606,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -6460749566082455064, guid: b4c76b159ca9d4645ad9bae8887bce52, type: 3}
+  m_Sprite: {fileID: 1130585511922708177, guid: c3cbad751366a22419f5e9dd6faf87e9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
